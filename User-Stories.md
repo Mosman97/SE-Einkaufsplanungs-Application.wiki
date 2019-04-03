@@ -1,2 +1,4 @@
-1.
-2.
+### 1. Grundnutzen
+Der User will seine Zeit im Supermarkt nicht unnötig beim Suchen von Prdoukten verschwenden, sondern zielgerichtet seinen Einkauf erledigen. 
+In der App erstellt der User eine neue Einkaufsliste. Dort fügt er über den Button "Produkt hinzufügen" neue Produkte hinzu, bis er alle gewünschten Produkte in seiner Einkaufsliste hat.
+Danach drückt er den Button "Supermarkt auswählen". Jetzt zeigt die App eine Liste mit den verfügbaren Supermärkten an, aus denen der User einen auswählt. Daraufhin erstellt die Software anhand der Einkaufsliste eine Routenplanung für den Einkauf. Diese wird dem User in einer statischen Oberfläche angezeigt. Durch den Button "Einkauf beenden" verlässt man die Oberfläche und kehrt ins Menü.
