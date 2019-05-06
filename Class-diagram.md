@@ -1,0 +1,54 @@
+# Class diagram
+@startuml
+
+title SE-Projekt - Class Diagram
+
+class Shoppinglist
+{
+listofProducts[Produt]
+loadList(String name)
+createList(Supermarket supermarket)
+saveList()
+deleteList(String nane)
+addProduct(Product newProduct)
+deleteProduct(Product oldProduct)
+}
+
+class Product
+{
+name
+categorie
+}
+
+class Supermarket
+{
+layout
+listofProducts
+containsProduct(Product product)
+}
+
+
+class NavigationControler
+{
+navigationStarten(Einkaufsliste)
+}
+
+class Position
+{
+shelf
+cloumn
+listofProducts_arary
+}
+
+NavigationControler "1" --o "1" Shoppinglist : calls
+NavigationControler "1" --o "1" Supermarket : calls
+Product "n" o-- "m" Shoppinglist : contains
+Supermarket "n" --o "m" Product : contains
+Position "1" o-- "n" Product : has
+Supermarket "1" --* "n" Position : has
+Supermarket "1" o-- "n" Shoppinglist : belongs to 
+
+@enduml
+
+
+![](https://i.imgur.com/JqqwYyq.png)
