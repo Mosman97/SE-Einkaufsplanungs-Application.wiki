@@ -1,0 +1,26 @@
+# Use Case Diagram
+ 
+## First Use Case
+1. Name of use case: Create list
+2. Nr. : 1
+3. Objective: The User creates a new list with all the items he wants to buy
+4. Scope: ???
+5. Level: main functionality
+6. Categorie: primary
+7. Involved Classes: Shoppinglist, Product, Supermarket
+8. Precondition: User has to have selected the right interface
+9. Postcondition (success): List is saved
+10. Postcondition (failure): User is returned to main menu. An error message is displayed. 
+11. Actors: User
+12. Trigger: "New List"-Button clicked
+13. Actions to exectue:
+    1. Choose supermarket
+    2. Enter product categorie
+    3. Choose product (brand)
+    4. Add product to list
+    5. IF not finished: GOTO Step 2
+    6. Save list
+14. Extensions: -
+15. Actions in case of exeption: 
+    ????
+
