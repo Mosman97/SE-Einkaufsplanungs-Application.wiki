@@ -1,3 +1,1 @@
-# Glossar
-
-Produktkategorien: Produktüberschriften, welche markenunabhängig sind wie z.B.: Milch, Wurst, Käse, Brot, etc.
+Product categories: Rough categories, that are independent of brand e.g.: Milk, Sausage, Cheese, Bread, etc.
