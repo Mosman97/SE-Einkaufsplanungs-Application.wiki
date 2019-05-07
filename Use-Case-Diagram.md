@@ -35,3 +35,26 @@
 
 ## 5. Use Case
 1. Name of use case: Start nagivation
+
+## UML (PlantUML)
+![](https://i.imgur.com/ugyb6qy.png)
+@startuml
+
+title SE-Project - Use Case Diagram
+
+:User:
+
+rectangle Einkaufsapp {
+    usecase (Create list) as cl
+    usecase (Start navigation) as sn
+    usecase (Edit list) as el
+    usecase (Delete list) as dl
+    usecase (Load list) as ll
+    sn -- User
+    cl -- User
+    ll -- User
+    el -- User
+    dl -- User
+}
+
+@enduml
