@@ -1,6 +1,6 @@
 # Use Case Diagram
  
-## First Use Case
+## 1. Use Case
 1. Name of use case: Create list
 2. Nr. : 1
 3. Objective: The User creates a new list with all the items he wants to buy
@@ -24,3 +24,14 @@
 15. Actions in case of exeption: 
     ????
 
+## 2. Use Case
+1. Name of use case: Delete list
+
+## 3. Use Case
+1. Name of use case: Edit list
+
+## 4. Use Case
+1. Name of use case: Load list
+
+## 5. Use Case
+1. Name of use case: Start nagivation
