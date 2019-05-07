@@ -4,7 +4,7 @@
 1. Name of use case: Create list
 2. Nr. : 1
 3. Objective: The User creates a new list with all the items he wants to buy
-4. Scope: ???
+4. Scope: global
 5. Level: main functionality
 6. Categorie: primary
 7. Involved Classes: Shoppinglist, Product, Supermarket
