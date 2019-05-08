@@ -37,7 +37,7 @@
 1. Name of use case: Start nagivation
 
 ## UML (PlantUML)
-![](https://i.imgur.com/ugyb6qy.png)
+![](https://i.imgur.com/NObNTzM.png)
 @startuml
 
 title SE-Project - Use Case Diagram
