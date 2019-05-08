@@ -42,19 +42,26 @@
 
 title SE-Project - Use Case Diagram
 
+left to right direction
+
 :User:
 
-rectangle Einkaufsapp {
-    usecase (Create list) as cl
-    usecase (Start navigation) as sn
-    usecase (Edit list) as el
-    usecase (Delete list) as dl
-    usecase (Load list) as ll
-    sn -- User
-    cl -- User
-    ll -- User
-    el -- User
-    dl -- User
+
+
+rectangle Shoppingapp { 
+    usecase (Start navigation) as sn 
+    rectangle List_administration {
+        usecase (Create list) as cl 
+        usecase (Edit list) as el 
+        usecase (Delete list) as dl 
+        usecase (Load list) as ll 
+    }
 }
+
+sn -- User 
+cl -- User 
+ll -- User 
+el -- User 
+dl -- User 
 
 @enduml
