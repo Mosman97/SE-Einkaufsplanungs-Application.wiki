@@ -51,4 +51,4 @@ Supermarket "1" --o "n" Shoppinglist : belongs to
 @enduml
 
 
-![](https://i.imgur.com/JqqwYyq.png)
+![](https://i.imgur.com/TAdvKgy.png)
