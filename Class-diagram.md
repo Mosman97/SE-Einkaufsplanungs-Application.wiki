@@ -40,13 +40,13 @@ cloumn
 listofProducts_arary
 }
 
-NavigationControler "1" --o "1" Shoppinglist : calls
-NavigationControler "1" --o "1" Supermarket : calls
-Product "n" o-- "m" Shoppinglist : contains
-Supermarket "n" --o "m" Product : contains
-Position "1" o-- "n" Product : has
-Supermarket "1" --* "n" Position : has
-Supermarket "1" o-- "n" Shoppinglist : belongs to 
+NavigationControler "1" o-- "1" Shoppinglist : calls
+NavigationControler "1" o-- "1" Supermarket : calls
+Product "n" --o "m" Shoppinglist : contains
+Supermarket "n" o-- "m" Product : contains
+Position "1" --o "n" Product : has
+Supermarket "1" *-- "n" Position : has
+Supermarket "1" --o "n" Shoppinglist : belongs to 
 
 @enduml
 
