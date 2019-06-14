@@ -26,6 +26,22 @@
 
 ## 2. Use Case
 1. Name of use case: Delete list
+2. Nr. : 2
+3. Objective: The list the user had selected is deleted.
+4. Scope: global
+5. Level: secondary function
+6. Categorie: optional
+7. Involved Classes: Shoppinglist
+8. Precondition: The user has selected a shoppinglist.
+9. Postcondition (success): The selected shoppinglist is deleted
+10. Postcondition (failure): The user is informed about an error
+11. Actors: user
+12. Trigger: "Delet"-Button in list interface is clicked
+13. Actions to exectue:
+    1. The selected list gets deleted
+    2. The user is returned to the main menu
+14. Extensions: A security check can be implemented 
+15. Actions in case of exeption: 
 
 ## 3. Use Case
 1. Name of use case: Edit list
