@@ -34,4 +34,4 @@ Shoppinglist1 : Products = Weizenbrot
 
 @enduml
 
-![](https://imgur.com/LzJBUaP)
+![](https://i.imgur.com/LzJBUaP.png)
