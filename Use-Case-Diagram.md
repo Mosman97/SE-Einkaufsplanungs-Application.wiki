@@ -126,7 +126,7 @@
 15. Actions in case of exeption: 
 
 ## UML (PlantUML)
-![](https://i.imgur.com/NObNTzM.png)
+![](https://imgur.com/hMhDzf2.png)
 
 
 @startuml
