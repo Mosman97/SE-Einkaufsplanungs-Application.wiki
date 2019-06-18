@@ -95,7 +95,7 @@
 7. Involved Classes: Shoppinglist, NavigatonController, Position?, Supermarket
 8. Precondition: The user has selected a shoppinglist.
 9. Postcondition (success): The Users is shown a map with a highligthed route.
-10. Postcondition (failure): The user is informed about an error an returned to the shoppniglist screen
+10. Postcondition (failure): The user is informed about an error and returned to the shoppniglist screen
 11. Actors: user
 12. Trigger: "Start Navigation"-Button in list interface is clicked
 13. Actions to exectue:
@@ -104,6 +104,25 @@
 14. Extensions: 
     The map show the position of the user.
     The map could have a feature to check items that were already bought. 
+15. Actions in case of exeption: 
+
+## 6. Use Case
+1. Name of use case: Remove item from list
+2. Nr. : 6
+3. Objective: The User can remove products from the list
+4. Scope: global
+5. Level: main functionality
+6. Categorie: secondary
+7. Involved Classes: Shoppinglist, Product
+8. Precondition: The user has selected a shoppinglist.
+9. Postcondition (success): The product is removed from the list
+10. Postcondition (failure): The list is unchnaged
+11. Actors: user
+12. Trigger: The "Delete"-Button of an item is pressed
+13. Actions to exectue:
+    1. The selected item is removed from the current list
+14. Extensions: 
+    Change trigger to slide item in list 
 15. Actions in case of exeption: 
 
 ## UML (PlantUML)
@@ -118,22 +137,22 @@ left to right direction
 
 :User:
 
-
-
 rectangle Shoppingapp { 
-    usecase (Start navigation) as sn 
-    rectangle List_administration {
-        usecase (Create list) as cl 
-        usecase (Edit list) as el 
-        usecase (Delete list) as dl 
-        usecase (Load list) as ll 
-    }
+usecase (Start navigation) as sn 
+rectangle List_administration {
+usecase (Create list) as cl 
+usecase (Add item to list) as el 
+usecase (Remove item from list) as rl
+usecase (Delete list) as dl 
+usecase (Load list) as ll 
+} 
 }
 
 sn -- User 
 cl -- User 
 ll -- User 
 el -- User 
-dl -- User 
+dl -- User
+rl -- User
 
 @enduml
