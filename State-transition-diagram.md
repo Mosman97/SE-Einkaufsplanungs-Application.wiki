@@ -25,4 +25,4 @@ mm --> [*]
 
 @enduml
 
-![](https://imgur.com/a/ee0aaFj.png)
+![](https://imgur.com/0MHdHwI.png)
