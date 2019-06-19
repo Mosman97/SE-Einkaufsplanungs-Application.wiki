@@ -1,52 +1,39 @@
-# Class diagram
+
 @startuml
 
-title SE-Projekt - Class Diagram
-
+title SE-Projekt - Class Diagram (Backend)
 class Shoppinglist
 {
-listofProducts[Produt]
-loadList(String name)
-createList(Supermarket supermarket)
-saveList()
-deleteList(String nane)
+layout: Bitmap
+listofProducts: List<Product>
 addProduct(Product newProduct)
 deleteProduct(Product oldProduct)
 }
 
 class Product
 {
-name
-categorie
+name: string
+categorie: string
+position_x: int
+position_y: int
 }
 
-class Supermarket
+class Pathfinding
 {
-layout
-listofProducts
-containsProduct(Product product)
+entrace: Position
+exit: Position
+returnBitmap(): Bitmap
 }
 
-
-class NavigationControler
+class MainActivity
 {
-navigationStarten(Einkaufsliste)
+startNavigation(Shoppinglist)
 }
 
-class Position
-{
-shelf
-cloumn
-listofProducts_arary
-}
-
-NavigationControler "1" o-- "1" Shoppinglist : calls
-NavigationControler "1" o-- "1" Supermarket : calls
+Pathfinding "1" o-- "1" Shoppinglist : has
+Pathfinding "1" --o "1" MainActivity : calls
 Product "n" --o "m" Shoppinglist : contains
-Supermarket "n" o-- "m" Product : contains
-Position "1" --o "n" Product : has
-Supermarket "1" *-- "n" Position : has
-Supermarket "1" --o "n" Shoppinglist : belongs to 
+MainActivity "1" o-- "1" Shoppinglist : handels
 
 @enduml
 
