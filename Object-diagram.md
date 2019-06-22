@@ -1,18 +1,23 @@
 @TODO: extend object diagram after class diagram is finished
 @startuml
 
-title Simple Object Diagram
+left to right direction
+
+title SE Project - Object diagram (Backend)
 
 object WeihenstephanMilch
 object WeizenBrot
 object WeihenstephanButter
-object Shoppinglist1
-object NavigtionController1
+object Kurzeinkauf
+object Pathfinding1
+object MainActivity1
 
-WeihenstephanMilch --o Shoppinglist1 : contains
-WeizenBrot --o Shoppinglist1 : contains
-WeihenstephanButter --o Shoppinglist1 : contains
-NavigtionController1 o-- Shoppinglist1 : calls
+WeihenstephanMilch --o Kurzeinkauf : contains
+WeizenBrot --o Kurzeinkauf : contains
+WeihenstephanButter --o Kurzeinkauf : contains
+Pathfinding1 o-- Kurzeinkauf : has
+MainActivity1 o-- Kurzeinkauf : handles
+MainActivity1 -- Pathfinding1 : calls
 
 WeihenstephanMilch : name = Weihenstphan
 WeihenstephanMilch : category = Milch
@@ -29,8 +34,15 @@ WeizenBrot : category = Brot
 WeizenBrot : pos_x = 16
 WeizenBrot : pos_y = 12
 
-Shoppinglist1 : name = Kurzeinkauf
-Shoppinglist1 : Products = Weizenbrot
+Kurzeinkauf : name = Kurzeinkauf
+Kurzeinkauf : layout = Bitmap1
+Kurzeinkauf : Products (start) = Weizenbrot
+
+Pathfinding1 : shoppinglist = Kurzeinkauf
+Pathfinding1 : entrance = (50,0)
+Pathfinding1 : exit = (2000,0)
+
+MainActivity1 : shoppinglist = Kurzeinkauf
 
 @enduml
 
