@@ -46,4 +46,4 @@ MainActivity1 : shoppinglist = Kurzeinkauf
 
 @enduml
 
-![](https://imgur.com/a/RkqpIxB.png)
+![](https://imgur.com/XOFc21Y.png)
