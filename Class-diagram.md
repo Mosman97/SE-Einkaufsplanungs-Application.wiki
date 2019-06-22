@@ -40,4 +40,4 @@ MainActivity "1" o-- "1" Shoppinglist : handels
 @enduml
 
 
-![](https://i.imgur.com/TAdvKgy.png)
+![](https://imgur.com/Uj6igGH.png)
